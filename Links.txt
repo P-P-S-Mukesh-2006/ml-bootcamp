@@ -1,0 +1,2 @@
+GitHub link : https://github.com/P-P-S-Mukesh-2006/ml-bootcamp/tree/master/practice
+Iris Dataset Link(for Week-1) : https://archive.ics.uci.edu/dataset/53/iris
